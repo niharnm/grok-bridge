@@ -1,0 +1,38 @@
+name: Route report
+description: Share whether a handoff route worked for you, including successful runs.
+body:
+  - type: markdown
+    attributes:
+      value: Most routes lack live evidence. A short report of a real run helps, whether it passed or was blocked. Remove credentials, Bot account IDs, and private transcript content.
+  - type: input
+    id: route
+    attributes:
+      label: Route
+      placeholder: Claude Code to Grok Bot
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - Completed and I checked the result
+        - Blocked (login, access, or permission)
+        - Failed
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What you ran and what happened
+      description: A harmless task, the command, the returned status, and how you checked the result.
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: Versions and host
+      description: Grok Bridge version, destination CLI version, operating system, and which computer ran the destination.
+      render: text
+    validations:
+      required: true

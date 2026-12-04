@@ -1,0 +1,37 @@
+name: Bug report
+description: A command failed, hung, or returned the wrong result.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Remove credentials, Bot account IDs, and private transcript content before posting.
+  - type: input
+    id: route
+    attributes:
+      label: Route
+      description: Source and destination.
+      placeholder: Grok Bot to Codex
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and output
+      description: The exact command, the JSON it printed, and the exit code.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: Versions
+      description: Output of `grok-bridge doctor`, plus Node.js, npm, operating system, and the destination CLI version.
+      render: text
+    validations:
+      required: true

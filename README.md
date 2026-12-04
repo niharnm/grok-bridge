@@ -6,9 +6,17 @@
 [![MIT license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Node.js 22+](https://img.shields.io/badge/node-%E2%89%A522-43853d.svg)](package.json)
 
-[Website](https://niharnm.github.io/grok-bridge/) · [Shared skill install](docs/skill-indexes.md) · [skills.sh pack](https://skills.sh/p/o02Pja39oijRhbnx) · [Release](https://github.com/niharnm/grok-bridge/releases/tag/v0.1.0-alpha.2)
+[Website](https://niharnm.github.io/grok-bridge/) · [Quick start](#start-with-one-task) · [Plugins](#install-the-host-plugins) · [Shared skill install](docs/skill-indexes.md) · [skills.sh pack](https://skills.sh/p/o02Pja39oijRhbnx) · [Release](https://github.com/niharnm/grok-bridge/releases/tag/v0.1.0-alpha.2)
 
-Hand a bounded task to another tool, get a result, and continue where you started. Grok Bridge packages a small shared runner, Codex, Claude Code, and Cursor plugins plus Antigravity and Muse Code skills, and a Grok Bot setup workflow. No runtime npm dependencies, separate bridge account, or custom remote-command server.
+Grok Bridge is an open-source command-line tool and set of agent skills for handing a task from one AI coding agent to another. Ask Grok Bot to run Codex, Claude Code, Cursor, Antigravity, or Muse Code on your repository, or send a task from any of those to a Grok Bot, and get the result back in the session you started from.
+
+Use it to:
+
+- get a second opinion on a change from a different model or agent, with `review` mode as the read-only default
+- delegate one scoped coding task to another agent CLI and check its result before continuing
+- start a long-running Grok Bot task from your terminal or coding agent and wait for a correlated final answer
+
+Grok Bridge packages a small shared runner, Codex, Claude Code, and Cursor plugins plus Antigravity and Muse Code skills, and a Grok Bot setup workflow. No runtime npm dependencies, separate bridge account, or custom remote-command server.
 
 **Experimental alpha.** Three directions have live evidence: Codex to Grok Bot, Grok Bot to Codex, and Grok Bot to Antigravity. Native Codex and Antigravity reads and edits also passed. Claude provider access, Cursor login, Antigravity source-host command permissions, and actual host skill discovery still limit acceptance. The Muse Code routes, added in `0.1.0-alpha.2`, have offline tests only and no live exchange yet. See the [acceptance record](docs/acceptance.md).
 
@@ -142,5 +150,9 @@ npm pack --dry-run
 There is no compilation step or runtime dependency install. CI exercises Node.js 22 and 24 on macOS and Linux. Windows execution and forward desktop-session authentication are not release-verified.
 
 The design was informed by OpenAI's [codex-plugin-cc](https://github.com/openai/codex-plugin-cc). That plugin has a richer Codex app-server broker and native transcript transfer. This independent implementation uses bounded CLI calls and explicit task context; it does not import complete chat histories. Read the [source study and design decisions](docs/architecture.md), [acceptance record](docs/acceptance.md), and [contribution guide](CONTRIBUTING.md).
+
+## Feedback
+
+Tried a route? [Open an issue](https://github.com/niharnm/grok-bridge/issues/new/choose) with what worked or failed. Reports from the Claude Code, Cursor, and Muse Code routes are the most useful right now, because none of them has live evidence yet. If the project is useful to you, starring the repository helps other people find it.
 
 Independent community project. No affiliation with or endorsement by OpenAI, Anthropic, xAI, Cursor, or Google is claimed.

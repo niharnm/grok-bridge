@@ -36,7 +36,8 @@ jobs:
           mkdir _site
           cp docs/index.html docs/404.html docs/site.css docs/site.js \
             docs/favicon.svg docs/social-card.png docs/robots.txt \
-            docs/sitemap.xml docs/indexnow.txt docs/.nojekyll _site/
+            docs/sitemap.xml docs/indexnow.txt docs/llms.txt docs/.nojekyll \
+            _site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
