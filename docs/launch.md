@@ -28,6 +28,17 @@ The [GitHub Pages migration](github-pages.md) is complete. [PR #2](https://githu
 
 The search results above apply to the new Pages URL. The former Vercel property's sitemap had processed successfully with one discovered page, but that prior result does not transfer to the new property.
 
+## Discoverability follow-up, December 4, 2026
+
+Repository changes: a plainer README opening with use cases, issue forms, `llms.txt` on the website, and more `package.json` keywords. The statuses in the table above were not rechecked on this date.
+
+Still open, and each needs the maintainer's own login:
+
+- **GitHub description and topics.** The description omits Muse Code. Suggested: `CLI and agent skills for task handoffs between Grok Bot and Codex, Claude Code, Cursor, Antigravity, and Muse Code. Experimental alpha.` Fifteen of twenty topic slots are used; suggested additions are `muse-code`, `grok`, `ai-agents`, `multi-agent`, and `coding-agents`.
+- **npm registry.** `grok-bridge` was unclaimed on the registry on this date. Publishing puts the project in npm search and allows a short install command. Cut a release that includes the npm 11 fix first, then update the pinned install commands.
+- **Next release.** `main` holds an unreleased fix for `npm install -g github:niharnm/grok-bridge#TAG`. A new tag makes that form work.
+- **Social preview.** Confirm `docs/social-card.png` is uploaded under the repository's Settings, Social preview, so shared GitHub links show it.
+
 ## Positioning
 
 An open-source CLI for explicit task handoffs between Grok Bot, Codex, Claude Code, Cursor, and Antigravity, with one shared implementation and eight configured directions.

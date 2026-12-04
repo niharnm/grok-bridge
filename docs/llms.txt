@@ -1,0 +1,27 @@
+# Grok Bridge
+
+> Open-source CLI and agent skills for task handoffs between Grok Bot and the Codex, Claude Code, Cursor, Antigravity, and Muse Code coding agents. Experimental alpha, MIT licensed, Node.js 22 or newer, no runtime npm dependencies.
+
+Grok Bridge is an independent community project. It is not affiliated with xAI, OpenAI, Anthropic, Cursor, Google, or Meta. The route to Grok Bot uses the community `grok-bot-cli` client and an unofficial gateway, not an official xAI Bot API. Ten directions are configured; three have live evidence (Codex to Grok Bot, Grok Bot to Codex, Grok Bot to Antigravity). It is not published to the npm registry; install the package attached to the GitHub release.
+
+Install:
+
+    npm install -g https://github.com/niharnm/grok-bridge/releases/download/v0.1.0-alpha.2/grok-bridge-0.1.0-alpha.2.tgz
+    grok-bridge doctor
+
+## Docs
+
+- [README](https://github.com/niharnm/grok-bridge/blob/main/README.md): overview, routes, install, commands, permissions
+- [Shared Agent Skill install](https://github.com/niharnm/grok-bridge/blob/main/docs/skill-indexes.md): Skills CLI commands for each host
+- [Grok Bot setup](https://github.com/niharnm/grok-bridge/blob/main/docs/grok-bot-setup.md)
+- [Cursor setup](https://github.com/niharnm/grok-bridge/blob/main/docs/cursor-setup.md)
+- [Antigravity setup](https://github.com/niharnm/grok-bridge/blob/main/docs/antigravity-setup.md)
+- [Muse Code setup](https://github.com/niharnm/grok-bridge/blob/main/docs/muse-setup.md)
+- [Acceptance record](https://github.com/niharnm/grok-bridge/blob/main/docs/acceptance.md): which routes were tested live and what is still unverified
+- [Security and data boundaries](https://github.com/niharnm/grok-bridge/blob/main/SECURITY.md)
+
+## Source
+
+- [Shared skill](https://github.com/niharnm/grok-bridge/blob/main/skills/grok-bridge/SKILL.md)
+- [Architecture and design decisions](https://github.com/niharnm/grok-bridge/blob/main/docs/architecture.md)
+- [Changelog](https://github.com/niharnm/grok-bridge/blob/main/CHANGELOG.md)

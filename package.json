@@ -19,7 +19,7 @@
     "plugins",
     "integrations",
     "skills",
-    ".agents",
+    ".agents/plugins",
     ".claude-plugin",
     ".cursor-plugin",
     "docs/*.md",
@@ -49,6 +49,19 @@
     "cli",
     "cursor",
     "antigravity",
-    "muse-code"
+    "muse-code",
+    "muse",
+    "grok",
+    "xai",
+    "ai-agents",
+    "coding-agents",
+    "multi-agent",
+    "agent-handoff",
+    "agent-skills",
+    "claude",
+    "claude-code-plugin",
+    "codex-plugin",
+    "cursor-plugin",
+    "delegation"
   ]
 }
